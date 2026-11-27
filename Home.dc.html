@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f6f7f1;color:#0e2633;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0b8a99;text-decoration:none}a:hover{color:#0e2633}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<div style="min-height:100vh;display:flex;flex-direction:column">
+  <sc-if value="{{ showBar }}" hint-placeholder-val="{{ true }}">
+    <div style="background:#0e2633;color:#f6f7f1;font-size:14px;padding:10px 20px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;text-align:center">
+      <span style="background:#c6e31b;color:#0e2633;font-weight:700;padding:2px 10px;border-radius:99px;font-size:12px;letter-spacing:.04em">NEW CLIENTS</span>
+      <span>Your first clean-up is free when you sign up for a regular service.</span>
+      <a href="Contact.dc.html" style="color:#c6e31b;font-weight:700">Claim it →</a>
+    </div>
+  </sc-if>
+
+  <header style="position:sticky;top:0;z-index:10;background:rgba(246,247,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e2e5d8">
+    <div style="max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
+      <a href="Home.dc.html" style="display:flex;align-items:center;gap:12px;color:#0e2633">
+        <img src="assets/ntjm-logo.png" alt="NTJM Dog Waste Removal" style="width:56px;height:56px;object-fit:contain">
+        <span style="font-family:'Bricolage Grotesque';font-weight:800;font-size:19px;line-height:1">NTJM<br><span style="font-weight:500;font-size:13px;color:#4a6370">Dog Waste Removal</span></span>
+      </a>
+      <nav style="display:flex;align-items:center;gap:28px;font-weight:500;font-size:15px;flex-wrap:wrap">
+        <a href="Home.dc.html" style="color:#0e2633;font-weight:700">Home</a>
+        <a href="Services.dc.html" style="color:#0e2633">Services</a>
+        <a href="Contact.dc.html" style="color:#0e2633">Contact</a>
+        <a href="tel:0466258870" style="border:1.5px solid #0e2633;color:#0e2633;padding:10px 18px;border-radius:99px;font-weight:700" style-hover="background:#0e2633;color:#fff">Call 0466 258 870</a>
+        <a href="Contact.dc.html" style="background:#0b8a99;color:#fff;padding:11px 20px;border-radius:99px;font-weight:700" style-hover="background:#0e2633;color:#fff">Free quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <section style="max-width:1240px;margin:0 auto;padding:64px 24px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:48px;align-items:center;width:100%">
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">DARWIN &amp; THE NORTHERN TERRITORY</span>
+      <h1 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(44px,6.4vw,84px);line-height:.95;letter-spacing:-.03em;margin:0;text-wrap:balance">We scoop the poop. <span style="background:linear-gradient(transparent 62%,#c6e31b 62%)">You enjoy the yard.</span></h1>
+      <p style="font-size:19px;line-height:1.55;color:#3d5561;margin:0;max-width:520px;text-wrap:pretty">Reliable, pet-safe dog waste removal for homes and businesses across the Top End. Weekly, fortnightly or one-off — we leave every yard clean, fresh and ready for play.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="Contact.dc.html" style="background:#0e2633;color:#fff;padding:16px 28px;border-radius:99px;font-weight:700;font-size:16px" style-hover="background:#0b8a99;color:#fff">Get a free quote</a>
+        <a href="Services.dc.html" style="border:1.5px solid #0e2633;color:#0e2633;padding:16px 28px;border-radius:99px;font-weight:700;font-size:16px" style-hover="background:#0e2633;color:#fff">See services</a>
+      </div>
+      <div style="display:flex;gap:28px;flex-wrap:wrap;padding-top:8px;font-size:14px;color:#3d5561">
+        <span style="display:flex;align-items:center;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:#0b8a99"></span>No lock-in contracts</span>
+        <span style="display:flex;align-items:center;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:#0b8a99"></span>Gate photo after every visit</span>
+        <span style="display:flex;align-items:center;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:#0b8a99"></span>Vetted local team</span>
+      </div>
+    </div>
+    <div style="position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center">
+      <div style="position:absolute;inset:0;border-radius:40px;background:#0b8a99;overflow:hidden">
+        <img src="https://placedog.net/1000/750?id=3" alt="team with dogs in a clean yard" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      </div>
+      <div style="position:absolute;right:-12px;top:-18px;width:44%;aspect-ratio:1/1;background:#f6f7f1;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(14,38,51,.15)">
+        <img src="assets/ntjm-logo.png" alt="" style="width:86%;height:86%;object-fit:contain">
+      </div>
+      <div style="position:absolute;left:-14px;bottom:56px;background:#c6e31b;color:#0e2633;border-radius:20px;padding:16px 20px;display:flex;flex-direction:column;gap:2px;box-shadow:0 16px 30px rgba(14,38,51,.15)">
+        <span style="font-family:'Bricolage Grotesque';font-weight:800;font-size:28px;line-height:1">100%</span>
+        <span style="font-size:13px;font-weight:500">Satisfaction guaranteed</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:40px 24px 88px;width:100%">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1px;background:#d9ddcd;border:1px solid #d9ddcd;border-radius:24px;overflow:hidden">
+      <sc-for list="{{ promises }}" as="p" hint-placeholder-count="3">
+        <div style="background:#f6f7f1;padding:32px;display:flex;flex-direction:column;gap:12px">
+          <span style="font-family:'DM Mono';font-size:13px;color:#0b8a99">{{ p.n }}</span>
+          <h3 style="font-family:'Bricolage Grotesque';font-weight:700;font-size:24px;margin:0">{{ p.t }}</h3>
+          <p style="margin:0;color:#3d5561;line-height:1.55;text-wrap:pretty">{{ p.d }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="about" style="max-width:1240px;margin:0 auto;padding:0 24px 96px;width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:56px;align-items:center">
+    <div style="aspect-ratio:4/3;position:relative;background:#0e2633;border-radius:32px;overflow:hidden">
+      <img src="https://placedog.net/1000/750?id=4" alt="the NTJM team with their dogs" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">ABOUT NTJM</span>
+      <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(34px,4.2vw,54px);line-height:1;letter-spacing:-.02em;margin:0;text-wrap:balance">A local Territory team of dog lovers.</h2>
+      <p style="margin:0;color:#3d5561;line-height:1.6;font-size:17px;text-wrap:pretty">We started NTJM because no one should spend their weekend with a bucket and shovel. Today we keep yards across Darwin clean and safe, so you can spend more time with your dogs and less time cleaning up after them.</p>
+      <a href="Services.dc.html" style="align-self:flex-start;background:#0e2633;color:#fff;padding:14px 24px;border-radius:99px;font-weight:700" style-hover="background:#0b8a99;color:#fff">Learn more</a>
+    </div>
+  </section>
+
+  <section style="background:#0e2633;color:#f6f7f1;padding:96px 24px">
+    <div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+        <div style="display:flex;flex-direction:column;gap:14px;max-width:640px">
+          <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#c6e31b">WHAT WE DO</span>
+          <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(36px,4.6vw,60px);line-height:1;letter-spacing:-.02em;margin:0">Two services. One very clean result.</h2>
+        </div>
+        <a href="Services.dc.html" style="color:#c6e31b;font-weight:700">All service details →</a>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px">
+        <sc-for list="{{ services }}" as="s" hint-placeholder-count="2">
+          <a href="Services.dc.html" style="background:#173747;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;color:#f6f7f1" style-hover="background:#1d4356;color:#f6f7f1">
+            <div style="aspect-ratio:16/9;position:relative;background:#0b8a99">
+              <img src="{{ s.src }}" alt="{{ s.t }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            </div>
+            <div style="padding:32px;display:flex;flex-direction:column;gap:16px">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+                <h3 style="font-family:'Bricolage Grotesque';font-weight:700;font-size:30px;margin:0">{{ s.t }}</h3>
+                <span style="width:44px;height:44px;border-radius:50%;background:#c6e31b;color:#0e2633;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0">→</span>
+              </div>
+              <p style="margin:0;color:#b9c9cf;line-height:1.55">{{ s.d }}</p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <sc-for list="{{ s.tags }}" as="tag" hint-placeholder-count="3">
+                  <span style="border:1px solid #3a5a6a;border-radius:99px;padding:6px 12px;font-size:13px">{{ tag }}</span>
+                </sc-for>
+              </div>
+            </div>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:96px 24px;width:100%;display:flex;flex-direction:column;gap:48px">
+    <div style="display:flex;flex-direction:column;gap:14px;max-width:640px">
+      <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">HOW IT WORKS</span>
+      <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(36px,4.6vw,60px);line-height:1;letter-spacing:-.02em;margin:0">Clean yard in three steps</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px">
+      <sc-for list="{{ steps }}" as="st" hint-placeholder-count="3">
+        <div style="display:flex;flex-direction:column;gap:16px;padding-top:24px;border-top:3px solid #0e2633">
+          <span style="font-family:'Bricolage Grotesque';font-weight:800;font-size:56px;line-height:1;color:#0b8a99">{{ st.n }}</span>
+          <h3 style="font-family:'Bricolage Grotesque';font-weight:700;font-size:24px;margin:0">{{ st.t }}</h3>
+          <p style="margin:0;color:#3d5561;line-height:1.55;text-wrap:pretty">{{ st.d }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="background:#e9eddc;padding:96px 24px">
+    <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:56px">
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">WHY NTJM</span>
+        <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(36px,4.6vw,60px);line-height:1;letter-spacing:-.02em;margin:0;text-wrap:balance">The Territory's most trusted scoopers</h2>
+        <p style="margin:0;color:#3d5561;line-height:1.6;font-size:17px">Local, insured and obsessive about the details — so you never have to think about it again.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px 28px">
+        <sc-for list="{{ reasons }}" as="r" hint-placeholder-count="6">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <span style="width:36px;height:36px;border-radius:10px;background:#0e2633;color:#c6e31b;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px">✓</span>
+            <h3 style="font-family:'Bricolage Grotesque';font-weight:700;font-size:20px;margin:4px 0 0">{{ r.t }}</h3>
+            <p style="margin:0;color:#3d5561;line-height:1.5;font-size:15px;text-wrap:pretty">{{ r.d }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:96px 24px;width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px">
+    <div style="background:#fff;border:1px solid #e2e5d8;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:16px;justify-content:space-between">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">REFER A FRIEND</span>
+        <h3 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:36px;line-height:1.05;margin:0">Spread the love, get $20 off.</h3>
+        <p style="margin:0;color:#3d5561;line-height:1.55">Know a dog owner who'd rather be throwing the ball than picking up after it? Refer them — when they sign up, you both save.</p>
+      </div>
+      <a href="Contact.dc.html" style="align-self:flex-start;border:1.5px solid #0e2633;color:#0e2633;padding:12px 22px;border-radius:99px;font-weight:700" style-hover="background:#0e2633;color:#fff">Refer someone</a>
+    </div>
+    <div style="background:#0b8a99;color:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:16px;justify-content:space-between">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#e4f5a0">GIVING BACK</span>
+        <h3 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:36px;line-height:1.05;margin:0">Proud to support the Top End.</h3>
+        <p style="margin:0;color:#e3f4f5;line-height:1.55">We partner with local animal rescues, sponsor community events and keep shared green spaces clean for everyone.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 24px 96px">
+    <div style="max-width:1240px;margin:0 auto;background:#c6e31b;border-radius:36px;padding:clamp(40px,6vw,72px);display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap">
+      <div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+        <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(36px,5vw,64px);line-height:.98;letter-spacing:-.02em;margin:0;color:#0e2633">Don't wait. Get your yard back.</h2>
+        <p style="margin:0;font-size:18px;color:#29404b">Free quote in minutes. First clean-up free with a regular plan.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="Contact.dc.html" style="background:#0e2633;color:#fff;padding:18px 30px;border-radius:99px;font-weight:700;font-size:17px" style-hover="background:#0b8a99;color:#fff">Get a free quote</a>
+        <a href="tel:0466258870" style="background:#fff;color:#0e2633;padding:18px 30px;border-radius:99px;font-weight:700;font-size:17px">Call 0466 258 870</a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#0e2633;color:#b9c9cf;padding:72px 24px 32px;margin-top:auto">
+    <div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:40px">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <img src="assets/ntjm-logo.png" alt="NTJM" style="width:88px;height:88px;object-fit:contain">
+          <span style="font-size:14px;line-height:1.5">Pet waste removal for Darwin and the Northern Territory.</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
+          <span style="color:#fff;font-weight:700">Pages</span>
+          <a href="Home.dc.html" style="color:#b9c9cf">Home</a>
+          <a href="Services.dc.html" style="color:#b9c9cf">Services</a>
+          <a href="Contact.dc.html" style="color:#b9c9cf">Contact</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
+          <span style="color:#fff;font-weight:700">Get in touch</span>
+          <a href="tel:0466258870" style="color:#b9c9cf">0466 258 870</a>
+          <a href="mailto:admin@ntjm.com.au" style="color:#b9c9cf">admin@ntjm.com.au</a>
+          <span>Darwin, McMinns Lagoon NT</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
+          <span style="color:#fff;font-weight:700">Office hours</span>
+          <span>Mon – Fri, 8:30am – 4:30pm</span>
+        </div>
+      </div>
+      <div style="border-top:1px solid #2a4756;padding-top:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px">
+        <span>© 2026 NTJM Dog Waste Removal</span>
+        <a href="#" style="color:#b9c9cf">Privacy policy</a>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showAnnouncement&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showBar: this.props.showAnnouncement ?? true,
+      promises: [
+        { n: '01', t: 'Reliable, hassle-free', d: 'We turn up on schedule, every time. Spend your time with your dog — not the shovel.' },
+        { n: '02', t: 'Satisfaction guaranteed', d: 'Not happy with a visit? Let us know and we\'ll come back and make it right, free.' },
+        { n: '03', t: 'Health & safety first', d: 'Sanitised tools between yards and eco-friendly disposal to keep pets and families safe.' }
+      ],
+      services: [
+        { t: 'Residential', img: '', src: 'https://placedog.net/1000/560?id=21', d: 'Say goodbye to weekend clean-ups. We keep your backyard clean so you can enjoy it.', tags: ['Weekly', 'Fortnightly', 'Monthly', 'One-off'] },
+        { t: 'Commercial', img: '', src: 'https://placedog.net/1000/560?id=34', d: 'Clean shared spaces for strata, apartments, parks and vet clinics — including pet waste stations.', tags: ['Strata & HOA', 'Waste stations', 'Parks'] }
+      ],
+      steps: [
+        { n: '1', t: 'Get a free quote', d: 'Tell us how many dogs and how often. We\'ll send a price — no obligation.' },
+        { n: '2', t: 'We scoop & sanitise', d: 'Our team cleans every corner of your yard and disinfects tools between visits.' },
+        { n: '3', t: 'Gate photo & text', d: 'You get a notification and a photo of your locked gate, so you know your pets are safe.' }
+      ],
+      reasons: [
+        { t: 'Vetted employees', d: 'Background-checked, trained team members you can trust on your property.' },
+        { t: 'Pet safety', d: 'Clean, sanitised equipment and a closed-gate policy on every visit.' },
+        { t: 'Customer portal', d: 'Manage your service, invoices and schedule online, any time.' },
+        { t: 'No contracts', d: 'Pause, change or cancel whenever you need. No lock-in.' },
+        { t: 'Gate photos', d: 'A photo of your secured gate after each clean for peace of mind.' },
+        { t: 'Notification texts', d: 'A heads-up before we arrive and a message once we\'re done.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f6f7f1;color:#0e2633;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0b8a99;text-decoration:none}a:hover{color:#0e2633}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<div style="min-height:100vh;display:flex;flex-direction:column">
+  <header style="position:sticky;top:0;z-index:10;background:rgba(246,247,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e2e5d8">
+    <div style="max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
+      <a href="Home.dc.html" style="display:flex;align-items:center;gap:12px;color:#0e2633">
+        <img src="assets/ntjm-logo.png" alt="NTJM Dog Waste Removal" style="width:56px;height:56px;object-fit:contain">
+        <span style="font-family:'Bricolage Grotesque';font-weight:800;font-size:19px;line-height:1">NTJM<br><span style="font-weight:500;font-size:13px;color:#4a6370">Dog Waste Removal</span></span>
+      </a>
+      <nav style="display:flex;align-items:center;gap:28px;font-weight:500;font-size:15px;flex-wrap:wrap">
+        <a href="Home.dc.html" style="color:#0e2633">Home</a>
+        <a href="Services.dc.html" style="color:#0e2633;font-weight:700">Services</a>
+        <a href="Contact.dc.html" style="color:#0e2633">Contact</a>
+        <a href="tel:0466258870" style="border:1.5px solid #0e2633;color:#0e2633;padding:10px 18px;border-radius:99px;font-weight:700" style-hover="background:#0e2633;color:#fff">Call 0466 258 870</a>
+        <a href="Contact.dc.html" style="background:#0b8a99;color:#fff;padding:11px 20px;border-radius:99px;font-weight:700" style-hover="background:#0e2633;color:#fff">Free quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <section style="max-width:1240px;margin:0 auto;padding:72px 24px 48px;width:100%;display:flex;flex-direction:column;gap:20px">
+    <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">SERVICES</span>
+    <h1 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(44px,6.4vw,84px);line-height:.95;letter-spacing:-.03em;margin:0;max-width:900px;text-wrap:balance">Pet waste removal, sorted — at home or at work.</h1>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;padding-top:12px">
+      <a href="#residential" style="background:#0e2633;color:#fff;padding:12px 22px;border-radius:99px;font-weight:700">Residential</a>
+      <a href="#commercial" style="border:1.5px solid #0e2633;color:#0e2633;padding:12px 22px;border-radius:99px;font-weight:700">Commercial</a>
+      <a href="#first-clean" style="border:1.5px solid #0e2633;color:#0e2633;padding:12px 22px;border-radius:99px;font-weight:700">Free first clean</a>
+    </div>
+  </section>
+
+  <section id="residential" style="max-width:1240px;margin:0 auto;padding:40px 24px 96px;width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:56px;align-items:center">
+    <div style="aspect-ratio:4/3;position:relative;background:#0b8a99;border-radius:32px;overflow:hidden">
+      <img src="https://placedog.net/1000/750?id=5" alt="NTJM ute outside a home" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">01 — RESIDENTIAL</span>
+      <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(34px,4.2vw,54px);line-height:1;letter-spacing:-.02em;margin:0">Say goodbye to the mess.</h2>
+      <p style="margin:0;color:#3d5561;line-height:1.6;font-size:17px">NTJM keeps your yard clean and your time free. Pick a schedule that suits your household — we'll handle the rest.</p>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <sc-for list="{{ resPoints }}" as="p" hint-placeholder-count="4">
+          <div style="display:flex;gap:12px;align-items:flex-start"><span style="width:22px;height:22px;border-radius:50%;background:#c6e31b;color:#0e2633;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;margin-top:1px">✓</span><span style="line-height:1.5">{{ p }}</span></div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#e9eddc;padding:88px 24px">
+    <div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">CHOOSE YOUR SCHEDULE</span>
+          <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(32px,4vw,48px);line-height:1;letter-spacing:-.02em;margin:0">How often should we visit?</h2>
+        </div>
+        <span style="color:#3d5561;font-size:15px">Pricing depends on number of dogs and yard size.</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+        <sc-for list="{{ plans }}" as="pl" hint-placeholder-count="4">
+          <div style="background:{{ pl.bg }};color:{{ pl.fg }};border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;min-height:240px">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <h3 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:28px;margin:0">{{ pl.t }}</h3>
+              <sc-if value="{{ pl.popular }}" hint-placeholder-val="{{ false }}"><span style="background:#c6e31b;color:#0e2633;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px">Most popular</span></sc-if>
+            </div>
+            <p style="margin:0;line-height:1.5;opacity:.85;flex:1">{{ pl.d }}</p>
+            <a href="Contact.dc.html" style="color:{{ pl.fg }};font-weight:700">Get a quote →</a>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="commercial" style="max-width:1240px;margin:0 auto;padding:96px 24px;width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:56px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#0b8a99">02 — COMMERCIAL</span>
+      <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(34px,4.2vw,54px);line-height:1;letter-spacing:-.02em;margin:0">Clean shared spaces your residents notice.</h2>
+      <p style="margin:0;color:#3d5561;line-height:1.6;font-size:17px">Tailored programs for strata, apartment complexes, HOAs, parks, vet clinics and dog-friendly businesses.</p>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <sc-for list="{{ comPoints }}" as="p" hint-placeholder-count="4">
+          <div style="display:flex;gap:12px;align-items:flex-start"><span style="width:22px;height:22px;border-radius:50%;background:#c6e31b;color:#0e2633;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;margin-top:1px">✓</span><span style="line-height:1.5">{{ p }}</span></div>
+        </sc-for>
+      </div>
+      <a href="Contact.dc.html" style="align-self:flex-start;background:#0e2633;color:#fff;padding:14px 24px;border-radius:99px;font-weight:700;margin-top:8px" style-hover="background:#0b8a99;color:#fff">Request a site assessment</a>
+    </div>
+    <div style="aspect-ratio:4/3;position:relative;background:#0e2633;border-radius:32px;overflow:hidden">
+      <img src="https://placedog.net/1000/750?id=6" alt="team at a pet waste station" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+    </div>
+  </section>
+
+  <section id="first-clean" style="background:#0e2633;color:#f6f7f1;padding:96px 24px">
+    <div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+      <div style="display:flex;flex-direction:column;gap:14px;max-width:720px">
+        <span style="font-family:'DM Mono';font-size:13px;letter-spacing:.08em;color:#c6e31b">FREE INITIAL CLEAN-UP WITH REGULAR SERVICE</span>
+        <h2 style="font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(36px,4.6vw,60px);line-height:1;letter-spacing:-.02em;margin:0">Why a regular service pays off</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:#2a4756;border:1px solid #2a4756;border-radius:24px;overflow:hidden">
+        <sc-for list="{{ benefits }}" as="b" hint-placeholder-count="5">
+          <div style="background:#0e2633;padding:32px;display:flex;flex-direction:column;gap:10px">
+            <h3 style="font-family:'Bricolage Grotesque';font-weight:700;font-size:22px;margin:0;color:#c6e31b">{{ b.t }}</h3>
+            <p style="margin:0;color:#b9c9cf;line-height:1.55;text-wrap:pretty">{{ b.d }}</p>
+          </div>
+        </sc-for>
+        <a href="Contact.dc.html" style="background:#c6e31b;color:#0e2633;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:16px" style-hover="background:#d6ef3a;color:#0e2633">
+          <span style="font-family:'Bricolage Grotesque';font-weight:800;font-size:28px;line-height:1.05">Claim your free first clean</span>
+          <span style="font-weight:700">Get a quote →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#0e2633;color:#b9c9cf;padding:72px 24px 32px;margin-top:auto;border-top:1px solid #2a4756">
+    <div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:40px">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <img src="assets/ntjm-logo.png" alt="NTJM" style="width:88px;height:88px;object-fit:contain">
+          <span style="font-size:14px;line-height:1.5">Pet waste removal for Darwin and the Northern Territory.</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
+          <span style="color:#fff;font-weight:700">Pages</span>
+          <a href="Home.dc.html" style="color:#b9c9cf">Home</a>
+          <a href="Services.dc.html" style="color:#b9c9cf">Services</a>
+          <a href="Contact.dc.html" style="color:#b9c9cf">Contact</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
+          <span style="color:#fff;font-weight:700">Get in touch</span>
+          <a href="tel:0466258870" style="color:#b9c9cf">0466 258 870</a>
+          <a href="mailto:admin@ntjm.com.au" style="color:#b9c9cf">admin@ntjm.com.au</a>
+          <span>Darwin, McMinns Lagoon NT</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
+          <span style="color:#fff;font-weight:700">Office hours</span>
+          <span>Mon – Fri, 8:30am – 4:30pm</span>
+        </div>
+      </div>
+      <div style="border-top:1px solid #2a4756;padding-top:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px">
+        <span>© 2026 NTJM Dog Waste Removal</span>
+        <a href="#" style="color:#b9c9cf">Privacy policy</a>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      resPoints: ['Weekly, fortnightly and monthly options', 'Affordable, transparent pricing', 'Quality on-site support with a smile', 'Gate photo and text after every visit'],
+      comPoints: ['Pet waste station installation and maintenance', 'Waste bags restocked and bins emptied', 'Common areas, lawns and walkways cleared', 'Flexible schedules with a dedicated contact'],
+      plans: [
+        { t: 'Weekly', d: 'Best for multi-dog homes. Your yard never gets a chance to build up.', bg: '#0e2633', fg: '#f6f7f1', popular: true },
+        { t: 'Fortnightly', d: 'A great balance for one or two dogs and smaller yards.', bg: '#fff', fg: '#0e2633', popular: false },
+        { t: 'Monthly', d: 'A thorough regular reset for low-traffic yards.', bg: '#fff', fg: '#0e2633', popular: false },
+        { t: 'One-off', d: 'Before a party, an inspection or a move. No commitment.', bg: '#fff', fg: '#0e2633', popular: false }
+      ],
+      benefits: [
+        { t: 'Convenience', d: 'Get your weekends back. A regular service means one less chore on your list.' },
+        { t: 'Health & hygiene', d: 'Pet waste carries bacteria and parasites. Regular removal protects kids and pets.' },
+        { t: 'Odour control', d: 'Frequent clean-ups stop smells before they start — especially in the Top End heat.' },
+        { t: 'Yard preservation', d: 'Waste burns lawns. Regular scooping keeps your grass green and healthy.' },
+        { t: 'Environmental care', d: 'Responsible disposal keeps waste out of stormwater and local waterways.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
